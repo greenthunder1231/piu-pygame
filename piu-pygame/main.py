@@ -25,7 +25,7 @@ class _settings:
         self.showstepscenter = (WINDOW_WIDTH * 0.5, WINDOW_HEIGHT * 0.85)
         
         # sound
-        self.volume = SimpleNamespace(hitsound=0.1, song=1)
+        self.volume = SimpleNamespace(hitsound=0.1, song=0.1)
         self.notesounds = False
 
 settings = _settings()

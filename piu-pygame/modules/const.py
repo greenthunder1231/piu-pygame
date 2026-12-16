@@ -11,6 +11,7 @@ class _const:
         self.OFFSET = -3.376177
         self.MEASUREOFFSET = 126
         self.DOUBLE = True # if beatmap is double or not
+        self.TICKCOUNT = 4
         self.BEATMAP = defaultbeatmaps['double']['paradoxx'] # the actual beatmap
         new = []
         for n in self.BEATMAP:
